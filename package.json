@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/package.json",
   "name": "opencode-images",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Image gallery for the OpenCode TUI: preview your attachments and the screenshots the agent captures, with hover previews, sidebar thumbnails and a full-history panel.",
   "type": "module",
   "license": "MIT",
@@ -23,13 +23,17 @@
     "screenshots"
   ],
   "exports": {
-    "./tui": "./src/tui.tsx"
+    "./tui": "./dist/tui.js"
   },
   "files": [
-    "src",
+    "dist",
     "README.md",
     "LICENSE"
   ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepack": "node scripts/build.mjs"
+  },
   "dependencies": {
     "@opencode/plugin": "latest"
   },
@@ -37,5 +41,9 @@
     "@opentui/core": ">=0.8.4",
     "@opentui/solid": ">=0.8.4",
     "solid-js": ">=1.9.0"
+  },
+  "devDependencies": {
+    "@opentui/solid": "0.8.4",
+    "solid-js": "1.9.17"
   }
 }
