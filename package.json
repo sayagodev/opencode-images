@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "opencode-images",
+  "version": "1.0.0",
+  "description": "Image gallery for the OpenCode TUI: preview your attachments and the screenshots the agent captures, with hover previews, sidebar thumbnails and a full-history panel.",
+  "type": "module",
+  "license": "MIT",
+  "author": "sayagodev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sayagodev/opencode-images.git"
+  },
+  "homepage": "https://github.com/sayagodev/opencode-images#readme",
+  "bugs": {
+    "url": "https://github.com/sayagodev/opencode-images/issues"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "tui",
+    "images",
+    "gallery",
+    "screenshots"
+  ],
+  "exports": {
+    "./tui": "./src/tui.tsx"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  },
+  "peerDependencies": {
+    "@opentui/core": ">=0.8.4",
+    "@opentui/solid": ">=0.8.4",
+    "solid-js": ">=1.9.0"
+  }
+}
